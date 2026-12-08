@@ -1,0 +1,9 @@
+{
+  "name": "killswitch-server",
+  "version": "1.0.0",
+  "description": "Killswitch online server: accounts, friends, lobbies, quick match and message relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
